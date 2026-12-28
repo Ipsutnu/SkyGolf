@@ -1,0 +1,21 @@
+#pragma once
+#include <SKSE/SKSE.h>
+#include <RE/Skyrim.h>
+#include <Windows.h>
+#include <algorithm>
+#include <array>
+#include <atomic>
+#include <chrono>
+#include <cmath>
+#include <deque>
+#include <filesystem>
+#include <functional>
+#include <mutex>
+#include <numbers>
+#include <optional>
+#include <random>
+#include <ranges>
+#include <span>
+#include <thread>
+#include <vector>
+using namespace std::string_view_literals;
